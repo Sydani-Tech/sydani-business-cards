@@ -291,7 +291,7 @@ onMounted(loadContact);
           rel="noopener"
         >
           <span class="save-icon">▣</span>
-          <span>Save to contacts</span>
+          <span>Save to your Contacts</span>
         </a>
 
         <section class="about-section">
